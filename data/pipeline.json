@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-10-24T07:31:51.817893+00:00",
-  "article_count": 497,
-  "candidate_issue_count": 332,
+  "generated_at": "2026-12-07T11:54:33.901899+00:00",
+  "article_count": 494,
+  "candidate_issue_count": 329,
   "top10_count": 10,
   "source_count": 14,
   "source_health": [
@@ -21,7 +21,7 @@
       "name": "Google News - India Politics",
       "type": "aggregator",
       "status": "ok",
-      "items": 102
+      "items": 100
     },
     {
       "name": "Google News - India Government",
@@ -39,7 +39,7 @@
       "name": "Google News - India Technology",
       "type": "aggregator",
       "status": "ok",
-      "items": 101
+      "items": 100
     },
     {
       "name": "Google News - India Crime",
@@ -69,7 +69,7 @@
       "name": "BBC - India",
       "type": "publisher",
       "status": "ok",
-      "items": 16
+      "items": 33
     },
     {
       "name": "The Hindu - Home",
