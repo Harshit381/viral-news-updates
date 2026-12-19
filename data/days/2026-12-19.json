@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-19",
+  "label": "19 Dec 2026",
+  "generated_at": "2026-12-19T08:20:07.114785+00:00",
+  "issues": [
+    {
+      "id": "ef4ea738058f",
+      "rank": 1,
+      "title": "‘He had PM ambitions’: Congress on why Sharad Pawar 'quit' the party in 1999",
+      "brief_summary": "Maharashtra Congress president Harshwardhan Sapkal claimed Sharad Pawar left Congress in 1999 to pursue the prime minister’s post, amid tensions over NCP(SP) backing for the Centre’s delimitation Bills. Citing accounts in books by Sonia Gandhi and Pawar's biography, Sapkal described the split as ambition-driven and claimed Pawar became a Congress",
+      "status": "Monitoring",
+      "category": "Politics & Government",
+      "score": 309.08,
+      "last_updated": "2026-12-19T07:01:36+00:00",
+      "source_count": 25,
+      "timeline_count": 28
+    },
+    {
+      "id": "4beb81681a4f",
+      "rank": 2,
+      "title": "NCPCR releases draft guidelines on social media use by children; seeks public comments",
+      "brief_summary": "NCPCR releases draft guidelines on social media use by children; seeks public comments. Coverage from The Hindu - Home, Telegraph India, Times of India - Top stories is grouped here as one tracked issue. Repeated reports are consolidated while distinct developments remain in chronological order.",
+      "status": "Monitoring",
+      "category": "India",
+      "score": 144.32,
+      "last_updated": "2026-12-19T07:42:22+00:00",
+      "source_count": 12,
+      "timeline_count": 13
+    },
+    {
+      "id": "2b1353ae57de",
+      "rank": 3,
+      "title": "Track Asia Cup II 2026: Ronaldo Laitonjam headlines India’s medal rush in New Delhi - full winners list",
+      "brief_summary": "Track Asia Cup II 2026: Ronaldo Laitonjam headlines India’s medal rush in New Delhi - full winners list. Coverage from ANI News, Cricbuzz, The New Indian Express is grouped here as one tracked issue. Repeated reports are consolidated while distinct developments remain in chronological order.",
+      "status": "Monitoring",
+      "category": "Sports",
+      "score": 112.18,
+      "last_updated": "2026-12-19T08:12:00+00:00",
+      "source_count": 8,
+      "timeline_count": 9
+    },
+    {
+      "id": "b21670f73249",
+      "rank": 4,
+      "title": "Watch: Chinakuri mine blast, Day 7: 11 bodies recovered, teams reach trapped zone",
+      "brief_summary": "Search operations are underway to locate the remaining trapped workers, while efforts are continuing to retrieve the eight bodies already located inside the mine Seven days after the December 13 explosion at the Chinakuri No. 3 Colliery in West Bengal’s Paschim Bardhaman district, rescue teams have reached the underground areas",
+      "status": "Monitoring",
+      "category": "India",
+      "score": 108.03,
+      "last_updated": "2026-12-19T07:29:32+00:00",
+      "source_count": 7,
+      "timeline_count": 12
+    },
+    {
+      "id": "93a259f5662f",
+      "rank": 5,
+      "title": "Union Minister Shri Ashwini Vaishnaw launches Pillar 1 (Design) under the Second Phase of the Semicon India Programme (Semicon 2.0)",
+      "brief_summary": "Union Minister Shri Ashwini Vaishnaw launches Pillar 1 (Design) under the Second Phase of the Semicon India Programme (Semicon 2.0). Coverage from News On AIR, ANI News, Press Information Bureau is grouped here as one tracked issue. Repeated reports are consolidated while distinct developments remain",
+      "status": "Monitoring",
+      "category": "India",
+      "score": 89.27,
+      "last_updated": "2026-12-19T06:30:00+00:00",
+      "source_count": 6,
+      "timeline_count": 8
+    },
+    {
+      "id": "bca724605e3b",
+      "rank": 6,
+      "title": "Tusker that killed four persons in Kodagu in Karnataka captured, moved to Dubare elephant camp",
+      "brief_summary": "Tusker that killed four persons in Kodagu in Karnataka captured, moved to Dubare elephant camp. Coverage from India Today, The Hindu - Home, The Indian Express is grouped here as one tracked issue. Repeated reports are consolidated while distinct developments remain in chronological order. Each",
+      "status": "Monitoring",
+      "category": "Karnataka",
+      "score": 75.89,
+      "last_updated": "2026-12-19T08:01:26+00:00",
+      "source_count": 5,
+      "timeline_count": 7
+    },
+    {
+      "id": "e36fc898aea8",
+      "rank": 7,
+      "title": "Non-service resident doctors in Tamil Nadu demand higher stipends",
+      "brief_summary": "TNRDA compared the stipends paid to resident doctors in 18 States, highlighting the disparity between Tamil Nadu and other States From Bengaluru to BRICS: CA. Sriram Reddy S named Honorary Trade Commissioner for Tamil Nadu and Karnataka",
+      "status": "Monitoring",
+      "category": "India",
+      "score": 69.83,
+      "last_updated": "2026-12-19T06:33:32+00:00",
+      "source_count": 9,
+      "timeline_count": 10
+    },
+    {
+      "id": "cd28ca9c56db",
+      "rank": 8,
+      "title": "India's space sector eyes commercial leap in 2027 as private firms gear up",
+      "brief_summary": "India's space sector eyes commercial leap in 2027 as private firms gear up. Coverage from ETV Bharat, SME Futures, Times of India - Top stories is grouped here as one tracked issue. Repeated reports are consolidated while distinct developments remain in chronological order. Each update",
+      "status": "Monitoring",
+      "category": "India",
+      "score": 56.7,
+      "last_updated": "2026-12-19T07:50:45+00:00",
+      "source_count": 4,
+      "timeline_count": 4
+    },
+    {
+      "id": "71ab0d1c9481",
+      "rank": 9,
+      "title": "Microsoft & Amazon Reaffirm $68.5 Billion Bet On India, AI & Data Centres Fuel Tech Ambitions",
+      "brief_summary": "Microsoft & Amazon Reaffirm $68.5 Billion Bet On India, AI & Data Centres Fuel Tech Ambitions. Coverage from IBTimes India, The Financial Express, ET Manufacturing is grouped here as one tracked issue. Repeated reports are consolidated while distinct developments remain in chronological order. Each update",
+      "status": "Monitoring",
+      "category": "Technology",
+      "score": 56.67,
+      "last_updated": "2026-12-19T07:40:50+00:00",
+      "source_count": 4,
+      "timeline_count": 4
+    },
+    {
+      "id": "85ae230d940d",
+      "rank": 10,
+      "title": "WATCH VIRAL VIDEO: ‘We Are From India, We Are Not Scared!’ 75-Year-Old Grandmother & 80-Year-Old Grandfather Go Skydiving In Thailand; Their Fearless Reactions & Message Will Win Your Heart",
+      "brief_summary": "WATCH VIRAL VIDEO: ‘We Are From India, We Are Not Scared!’ 75-Year-Old Grandmother & 80-Year-Old Grandfather Go Skydiving In Thailand; Their Fearless Reactions & Message Will Win Your Heart. Coverage from The Economic Times, News18, The Sunday Guardian is grouped here as one tracked issue.",
+      "status": "Monitoring",
+      "category": "India",
+      "score": 55.92,
+      "last_updated": "2026-12-19T01:14:10+00:00",
+      "source_count": 4,
+      "timeline_count": 4
+    }
+  ]
+}
