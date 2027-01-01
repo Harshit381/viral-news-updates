@@ -1,0 +1,127 @@
+{
+  "date": "2027-01-01",
+  "label": "01 Jan 2027",
+  "generated_at": "2027-01-01T10:01:57.027154+00:00",
+  "issues": [
+    {
+      "id": "aca9983a9d21",
+      "rank": 1,
+      "title": "Economists project India's FY27 GDP growth at 7.5 per cent and retail inflation at 5.3 per cent, flag reliance on China for tunnel boring machines and rare-earth magnets: Ficci survey",
+      "brief_summary": "Revised GDP using 2022-23 base year improves India’s post-Covid data India’s FY22 GDP growth revised to 11.9% under new GDP back series India’s GDP grew at fastest pace in 7 decades post-Covid, says govt data Indian economy's growth after COVID was fastest in 70 years",
+      "status": "Monitoring",
+      "category": "Business",
+      "score": 306.0,
+      "last_updated": "2027-01-01T06:53:43+00:00",
+      "source_count": 27,
+      "timeline_count": 34
+    },
+    {
+      "id": "a1783769b6b2",
+      "rank": 2,
+      "title": "UPI transactions hit record Rs 32.4 lakh crore in Dec as year-end spending picks up",
+      "brief_summary": "Gross GST collections rose 24 per cent to Rs 2.16 lakh crore in December 2026, with domestic transactions up 17.9 per cent and imports climbing 38.3 per cent. Net collections increased 19.9 per cent after refunds, which rose 44.2 per cent year-on-year. Punjab recorded the strongest state growth; Maharashtra contributed",
+      "status": "Monitoring",
+      "category": "India",
+      "score": 136.85,
+      "last_updated": "2027-01-01T08:34:00+00:00",
+      "source_count": 10,
+      "timeline_count": 11
+    },
+    {
+      "id": "cb7961961173",
+      "rank": 3,
+      "title": "India, Pakistan exchange list of nuclear installations",
+      "brief_summary": "India, Pakistan exchange list of nuclear installations. Coverage from Times of India - Top stories, The Hindu - Home, The Hindu is grouped here as one tracked issue. Repeated reports are consolidated while distinct developments remain in chronological order. Each update keeps its available article",
+      "status": "Monitoring",
+      "category": "World",
+      "score": 113.49,
+      "last_updated": "2027-01-01T09:42:19+00:00",
+      "source_count": 8,
+      "timeline_count": 8
+    },
+    {
+      "id": "2647adb79c01",
+      "rank": 4,
+      "title": "‘Real King of 2026’: Piyush Goyal hails India’s trade deals in 2026 and $859 bn exports",
+      "brief_summary": "In December 2026, India advanced trade agreements with Canada, the United States and the European Union. Piyush Goyal described the progress as a “December trade hat-trick,” citing rising exports and stronger partnerships. Goods exports reached $859.3 billion in FY26, while first-half FY27 exports stood at $443 billion. Exports to 56",
+      "status": "Monitoring",
+      "category": "Business",
+      "score": 99.43,
+      "last_updated": "2027-01-01T08:13:51+00:00",
+      "source_count": 8,
+      "timeline_count": 9
+    },
+    {
+      "id": "fb40538680f9",
+      "rank": 5,
+      "title": "Watch: From the ground: Bandipora on alert after a deadly avalanche hits Gurez",
+      "brief_summary": "The floods affected the villages of Pebounang, Bobalo and Ogoansam, leaving dozens of families displaced and cutting off access to some communities The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day. Following a deadly avalanche in Gurez,",
+      "status": "Monitoring",
+      "category": "India",
+      "score": 90.36,
+      "last_updated": "2027-01-01T09:07:13+00:00",
+      "source_count": 8,
+      "timeline_count": 10
+    },
+    {
+      "id": "4bea2b028f69",
+      "rank": 6,
+      "title": "Karnataka calls Rs 2,760 crore drought relief from Centre an 'insult' to farmers",
+      "brief_summary": "Karnataka calls Rs 2,760 crore drought relief from Centre an 'insult' to farmers. Coverage from India Today, India Today - Latest, Deccan Herald is grouped here as one tracked issue. Repeated reports are consolidated while distinct developments remain in chronological order. Each update keeps its",
+      "status": "Monitoring",
+      "category": "Karnataka",
+      "score": 69.81,
+      "last_updated": "2027-01-01T09:33:47+00:00",
+      "source_count": 5,
+      "timeline_count": 5
+    },
+    {
+      "id": "7cc75ff2996b",
+      "rank": 7,
+      "title": "India Favours Platform-Led Child Safety Over Blanket Social Media Ban; Proposes Algorithm Transparency, Tighter Safeguards",
+      "brief_summary": "India Favours Platform-Led Child Safety Over Blanket Social Media Ban; Proposes Algorithm Transparency, Tighter Safeguards. Coverage from Business Standard, DD News, ETV Bharat is grouped here as one tracked issue. Repeated reports are consolidated while distinct developments remain in chronological order. Each update keeps its",
+      "status": "Monitoring",
+      "category": "India",
+      "score": 69.81,
+      "last_updated": "2027-01-01T05:58:51+00:00",
+      "source_count": 6,
+      "timeline_count": 5
+    },
+    {
+      "id": "78f8144938e3",
+      "rank": 8,
+      "title": "J&K avalanche LIVE updates: Government, Army didn't know about avalanches for three days, says CM Abdullah",
+      "brief_summary": "J&K avalanche LIVE updates: Government, Army didn't know about avalanches for three days, says CM Abdullah. Coverage from The Hindu - Home, The Hindu, Hindustan Times is grouped here as one tracked issue. Repeated reports are consolidated while distinct developments remain in chronological order. Each",
+      "status": "Monitoring",
+      "category": "India",
+      "score": 57.53,
+      "last_updated": "2027-01-01T09:53:33+00:00",
+      "source_count": 6,
+      "timeline_count": 8
+    },
+    {
+      "id": "3432917493ac",
+      "rank": 9,
+      "title": "The India-Bangladesh dispute over Sheikh Hasina’s extradition | Explained",
+      "brief_summary": "In November 2025, the International Crimes Tribunal of Bangladesh sentenced Ms. Hasina to death holding her responsible for the killing of nearly 1400 people in the crackdown of July-August 2024 Who is Sarita Yadav? How a Kanpur BTech graduate in information technology became a BSF Assistant Commandant and grabbed attention",
+      "status": "Monitoring",
+      "category": "World",
+      "score": 57.28,
+      "last_updated": "2027-01-01T08:41:57+00:00",
+      "source_count": 4,
+      "timeline_count": 4
+    },
+    {
+      "id": "d82e15b3f35b",
+      "rank": 10,
+      "title": "India's 2027 cricket calendar: From BGT to World Cup, a blockbuster year awaits",
+      "brief_summary": "India's 2027 cricket calendar: From BGT to World Cup, a blockbuster year awaits. Coverage from Cricinfo, The Times of India, Hindustan Times is grouped here as one tracked issue. Repeated reports are consolidated while distinct developments remain in chronological order. Each update keeps its available",
+      "status": "Monitoring",
+      "category": "Sports",
+      "score": 57.03,
+      "last_updated": "2027-01-01T06:05:44+00:00",
+      "source_count": 7,
+      "timeline_count": 10
+    }
+  ]
+}
